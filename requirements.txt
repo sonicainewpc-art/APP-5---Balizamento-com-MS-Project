@@ -1,0 +1,6 @@
+streamlit>=1.60.0
+mpxj>=16.5.0
+JPype1>=1.7.1
+python-docx>=1.2.0
+openpyxl>=3.1.5
+anthropic>=0.120.2
